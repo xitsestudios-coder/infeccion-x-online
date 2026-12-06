@@ -1,0 +1,9 @@
+{
+  "name": "infeccion-x-multijugador",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Servidor de salas online para INFECCIÓN X (2 jugadores)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2", "socket.io": "^4.8.1" }
+}

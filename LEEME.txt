@@ -1,0 +1,29 @@
+INFECCIÓN X - PROTOTIPO MULTIJUGADOR ONLINE (2 JUGADORES)
+
+IMPORTANTE
+No abras index.html directamente desde Descargas. La dirección content:// o file:// no ejecuta el servidor. El juego debe abrirse desde una dirección web pública que ejecute server.js.
+
+QUÉ INCLUYE
+- index.html: tu juego con el menú multijugador.
+- server.js: servidor de salas con códigos de 5 caracteres.
+- package.json: dependencias y comando de inicio.
+- render.yaml: configuración para desplegar como servicio Node en Render.
+
+PUBLICARLO (requiere una cuenta y un repositorio Git)
+1. Sube TODOS los archivos de esta carpeta a un repositorio Git.
+2. En Render, crea un servicio nuevo de tipo Web Service y conecta ese repositorio.
+3. Render puede detectar render.yaml automáticamente. Si pide los comandos manualmente:
+   Build Command: npm install
+   Start Command: npm start
+4. Espera a que el despliegue termine y copia la dirección pública HTTPS que Render asigna (termina en onrender.com).
+5. Abre ESA dirección pública en el primer teléfono y en el segundo teléfono. No abras el archivo descargado.
+6. En el primer teléfono pulsa MULTIJUGADOR ONLINE > CREAR SALA. En el segundo introduce el código y pulsa UNIRME.
+
+PRUEBA DEL SERVIDOR
+Abre la dirección pública seguida de /health. Si responde con JSON que contiene "ok":true, el servidor está activo.
+
+NOTAS
+- El plan gratuito puede dormir tras 15 minutos sin tráfico; la primera conexión posterior puede tardar alrededor de un minuto.
+- Esta versión inicial solo permite crear/unirse a salas y ver el avatar del otro jugador moverse.
+- Todavía NO sincroniza zombis, disparos, daño, inventario, compras ni rondas. No es todavía un cooperativo completo.
+- Si no tienes una cuenta o no puedes publicar el repositorio, pide ayuda a un adulto de confianza para realizar el despliegue.
